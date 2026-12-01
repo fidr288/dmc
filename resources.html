@@ -1,45 +1,48 @@
 <!DOCTYPE HTML>
-<!--
-	Massively by HTML5 UP
-	html5up.net | @ajlkn
-	Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
--->
 <html lang="en">
 	<head>
-		<title>Patient Resources 患者资源 | Dominion Medical Centre</title>
+		<title>Patient Resources 患者资源 · Dominion Medical Centre</title>
 		<meta charset="utf-8" />
 		<meta name="viewport" content="width=device-width, initial-scale=1" />
-		<link rel="stylesheet" href="assets/css/main.css" />
-		<link rel="stylesheet" href="assets/css/custom.css?v=6" />
-		<noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
+		<meta name="description" content="Trusted NZ health guides, helplines, screening links, and welfare forms curated by Dominion Medical Centre." />
+		<link rel="preconnect" href="https://fonts.googleapis.com" />
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+		<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+		<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+		<link rel="stylesheet" href="assets/css/modern.css?v=7" />
 	</head>
-	<body class="is-preload">
+	<body>
 
-		<!-- Wrapper -->
-		<div id="wrapper" class="fade-in">
+		<!-- Top Clinic Strip -->
+		<div class="top-strip">
+			<div class="container top-strip-inner">
+				<span>349 Mt Albert Rd, Mt Roskill &middot; Mon–Fri 9am–1pm, 2pm–5pm</span>
+				<span>
+					Call <a href="tel:+6496204986">09-6204986</a> &nbsp;&middot;&nbsp;
+					<span class="emergency-pill">Emergency: Dial <a href="tel:111">111</a></span>
+				</span>
+			</div>
+		</div>
 
-			<!-- Header -->
-			<header id="header">
-				<a href="index.html" class="logo">DMC</a>
-			</header>
+		<!-- Shared Sticky Navigation -->
+		<div id="site-nav"></div>
 
-			<!-- Shared Nav -->
-			<div id="site-nav"></div>
-
-			<!-- Main -->
-			<div id="main">
-				<section class="career-section">
-
-					<!-- Page Header & Search -->
-					<div class="career-hero" style="margin-bottom: 2rem;">
-						<h1>Patient Resources</h1>
-						<div class="subtitle-zh" style="margin-bottom: 1.25rem;">健康资讯与服务目录</div>
-						<div class="resource-search-wrap">
-							<input type="search" id="resource-search" placeholder="Search topics or keywords / 搜索关键词 (e.g. diabetes, 糖尿病, helpline)..." aria-label="Search resources" />
-						</div>
+		<main>
+			<!-- Page Header & Search -->
+			<section class="page-hero">
+				<div class="container">
+					<h1>Patient Resources</h1>
+					<p class="subtitle-zh">健康资讯与服务目录 · Curated helplines, forms &amp; trusted health guides</p>
+					<div class="resource-search-wrap">
+						<i class="fas fa-search resource-search-icon" aria-hidden="true"></i>
+						<input type="search" id="resource-search" placeholder="Search topics or keywords / 搜索关键词 (e.g. diabetes, 糖尿病, helpline)..." aria-label="Search resources" />
 					</div>
+				</div>
+			</section>
 
-					<!-- 2-Column Accordion Grid -->
+			<!-- 2-Column Accordion Grid -->
+			<section class="section">
+				<div class="container">
 					<div class="resources-grid" id="resources-grid">
 
 						<!-- Column 1 -->
@@ -407,25 +410,15 @@
 					<p id="resource-empty" class="resource-empty" style="display: none;">
 						No matching resources found. / 未找到相关资源。
 					</p>
+				</div>
+			</section>
+		</main>
 
-				</section>
-			</div>
+		<!-- Shared Footer -->
+		<div id="site-footer"></div>
 
-			<!-- Shared Footer -->
-			<div id="site-footer"></div>
-
-		</div>
-
-		<!-- Scripts -->
-		<script src="assets/js/jquery.min.js"></script>
-		<script src="assets/js/jquery.scrollex.min.js"></script>
-		<script src="assets/js/jquery.scrolly.min.js"></script>
-		<script src="assets/js/browser.min.js"></script>
-		<script src="assets/js/breakpoints.min.js"></script>
-		<script src="assets/js/util.js"></script>
-		<script src="assets/js/nav.js?v=2"></script>
+		<script src="assets/js/nav.js?v=3"></script>
 		<script src="assets/js/footer.js?v=2"></script>
-		<script src="assets/js/main.js"></script>
 		<script>
 			(function () {
 				var input = document.getElementById('resource-search');
@@ -458,6 +451,5 @@
 				});
 			})();
 		</script>
-
 	</body>
 </html>

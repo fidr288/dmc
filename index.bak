@@ -1,0 +1,311 @@
+<!DOCTYPE HTML>
+<html lang="en">
+	<head>
+		<title>Dominion Medical Centre · Mt Roskill, Auckland</title>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<meta name="description" content="Dominion Medical Centre in Mt Roskill, Auckland. Bilingual family GP care in English, Mandarin (普通话) and Cantonese (粤语)." />
+		<link rel="preconnect" href="https://fonts.googleapis.com" />
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+		<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+		<link rel="stylesheet" href="assets/css/fontawesome-all.min.css" />
+		<link rel="stylesheet" href="assets/css/modern.css?v=2" />
+	</head>
+	<body>
+
+		<!-- Top Clinic Strip -->
+		<div class="top-strip">
+			<div class="container top-strip-inner">
+				<span>349 Mt Albert Rd, Mt Roskill &middot; Mon–Fri 9am–1pm, 2pm–5pm</span>
+				<span>
+					Call <a href="tel:+6496204986">09-6204986</a> &nbsp;&middot;&nbsp;
+					<span class="emergency-pill">Emergency: Dial <a href="tel:111">111</a></span>
+				</span>
+			</div>
+		</div>
+
+		<!-- Shared Sticky Navigation -->
+		<div id="site-nav"></div>
+
+		<main>
+			<!-- Hero (Full-width) -->
+			<section class="hero">
+				<div class="container">
+					<h1>Family medical care in the language you're most comfortable speaking.</h1>
+					<p class="hero-sub">
+						Dominion Medical Centre is a Foundation Standard accredited GP clinic in Mt Roskill, providing attentive healthcare for individuals and families.
+						<span class="zh-line">位于 Mt Roskill 的家庭全科诊所，为您提供英语、普通话及粤语医疗服务。</span>
+					</p>
+				</div>
+			</section>
+
+			<!-- Quick Patient Services (All 8 actions in one unified grid) -->
+			<section class="section">
+				<div class="container">
+					<div class="section-header">
+						<h2>Patient Services <span class="zh">患者常用服务</span></h2>
+						<p>Everything you need online — from booking an appointment to requesting repeat prescriptions.</p>
+					</div>
+
+					<div class="actions-grid">
+						<a href="https://form.jotform.com/230626496244055" class="action-card">
+							<span class="action-icon"><i class="fas fa-calendar-check" aria-hidden="true"></i></span>
+							<div class="action-text">
+								<strong>Book Online</strong>
+								<span>在线预约</span>
+							</div>
+							<span class="action-arrow" aria-hidden="true">&rarr;</span>
+						</a>
+
+						<a href="https://form.jotform.com/243126636298867" class="action-card">
+							<span class="action-icon"><i class="fas fa-prescription-bottle-alt" aria-hidden="true"></i></span>
+							<div class="action-text">
+								<strong>Prescriptions</strong>
+								<span>在线续方 / 处方</span>
+							</div>
+							<span class="action-arrow" aria-hidden="true">&rarr;</span>
+						</a>
+
+						<a href="#" id="open-pay-modal" class="action-card" role="button">
+							<span class="action-icon"><i class="fas fa-credit-card" aria-hidden="true"></i></span>
+							<div class="action-text">
+								<strong>Pay Online</strong>
+								<span>银行转账 / 支付</span>
+							</div>
+							<span class="action-arrow" aria-hidden="true">&rarr;</span>
+						</a>
+
+						<a href="https://form.jotform.com/230621012239038" class="action-card">
+							<span class="action-icon"><i class="fas fa-envelope" aria-hidden="true"></i></span>
+							<div class="action-text">
+								<strong>Message Us</strong>
+								<span>在线留言</span>
+							</div>
+							<span class="action-arrow" aria-hidden="true">&rarr;</span>
+						</a>
+
+						<a href="https://form.jotform.com/230620815106849" class="action-card">
+							<span class="action-icon"><i class="fas fa-user-md" aria-hidden="true"></i></span>
+							<div class="action-text">
+								<strong>Online Advice</strong>
+								<span>医生在线咨询</span>
+							</div>
+							<span class="action-arrow" aria-hidden="true">&rarr;</span>
+						</a>
+
+						<a href="https://login.vensa.com/home" class="action-card">
+							<span class="action-icon"><i class="fas fa-laptop-medical" aria-hidden="true"></i></span>
+							<div class="action-text">
+								<strong>Patient Portal</strong>
+								<span>Vensa 患者门户</span>
+							</div>
+							<span class="action-arrow" aria-hidden="true">&rarr;</span>
+						</a>
+
+						<a href="https://form.jotform.com/241368526496063" class="action-card">
+							<span class="action-icon"><i class="fas fa-user-plus" aria-hidden="true"></i></span>
+							<div class="action-text">
+								<strong>Enrol Online</strong>
+								<span>新病人网上注册</span>
+							</div>
+							<span class="action-arrow" aria-hidden="true">&rarr;</span>
+						</a>
+
+						<a href="https://www.jotform.com/app/231217148606856" class="action-card">
+							<span class="action-icon"><i class="fas fa-mobile-alt" aria-hidden="true"></i></span>
+							<div class="action-text">
+								<strong>DMC Mobile App</strong>
+								<span>安装手机应用</span>
+							</div>
+							<span class="action-arrow" aria-hidden="true">&rarr;</span>
+						</a>
+					</div>
+				</div>
+			</section>
+
+			<!-- Collapsible Clinic Notices & Updates -->
+			<section class="section section-tint">
+				<div class="container">
+					<div class="section-header">
+						<h2>Clinic Updates &amp; Notices <span class="zh">诊所通知</span></h2>
+						<p>Click any notice below to expand full details. 点击下方通知查看详情。</p>
+					</div>
+
+					<div class="notices-list">
+						<details class="notice-accordion is-urgent">
+							<summary>
+								<span class="notice-badge">Urgent 紧急</span>
+								<span>Phone Scam Warning</span>
+								<span class="notice-title-zh">防范冒充诊所电话诈骗</span>
+							</summary>
+							<div class="notice-body">
+								<p>
+									Individuals pretending to represent Dominion Medical Centre are calling patients claiming they are owed a cash reward or refund, and asking them to buy Apple gift cards or credit vouchers.
+								</p>
+								<p><strong>This is a scam. We will never:</strong></p>
+								<ul>
+									<li>Offer cash rewards or unexpected financial bonuses over the phone.</li>
+									<li>Ask you to purchase gift cards, vouchers, or cryptocurrency.</li>
+									<li>Request banking passwords, PINs, or credit card details via phone or text.</li>
+								</ul>
+								<p><strong>What to do:</strong> Hang up immediately and call <a href="tel:+6496204986">09-6204986</a> to verify. Report losses to NZ Police and <a href="https://netsafe.org.nz">netsafe.org.nz</a>.</p>
+								<hr style="border: 0; border-top: 1px solid #e5e7eb; margin: 1rem 0;" />
+								<p>
+									有诈骗分子冒充本诊所致电病患，声称有现金奖励或退款，并指示购买Apple礼品卡或点数券。<strong>本诊所绝不会</strong>透过电话提供现金奖励、要求购买礼品卡或索取银行密码。请立即挂断电话，并拨打 <a href="tel:+6496204986">09-6204986</a> 核实。
+								</p>
+							</div>
+						</details>
+
+						<details class="notice-accordion is-holiday">
+							<summary>
+								<span class="notice-badge">Holiday 假期</span>
+								<span>Holiday Closure: 25 Dec 2026 – 4 Jan 2027</span>
+								<span class="notice-title-zh">圣诞及新年假期通知</span>
+							</summary>
+							<div class="notice-body">
+								<p>
+									The clinic is closed from 25 Dec 2026 to 4 Jan 2027 and will resume on 5 Jan 2027. Online repeat prescriptions and limited online clinical support remain available with longer processing times. Call <strong>111</strong> in an emergency.
+								</p>
+								<p>
+									本诊所将于2026年12月25日至2027年1月4日休息，2027年1月5日恢复营业。假期期间仍提供在线重复处方及有限的在线会诊（处理时间较长）。紧急情况请拨打111。
+								</p>
+								<div class="notice-actions">
+									<a href="https://form.jotform.com/243126636298867" class="btn btn-secondary btn-sm">Prescriptions 处方</a>
+									<a href="https://form.jotform.com/230620815106849" class="btn btn-secondary btn-sm">Online Advice 医生咨询</a>
+								</div>
+							</div>
+						</details>
+					</div>
+				</div>
+			</section>
+
+			<!-- About & Promises -->
+			<section class="section section-white">
+				<div class="container">
+					<div class="section-header">
+						<h2>Care built around understanding you <span class="zh">以人为本的家庭医疗</span></h2>
+						<p>We focus on clear communication, transparent pricing, and long-term continuity of care for Mt Roskill families.</p>
+					</div>
+
+					<div class="promises-grid">
+						<div class="promise-card">
+							<h3>You will be understood</h3>
+							<p>Consultations in English, Mandarin, and Cantonese so you can explain your health clearly in your own language.</p>
+							<p class="zh">提供英语、普通话及粤语接诊，让您无障碍清晰表达病情。</p>
+						</div>
+						<div class="promise-card">
+							<h3>Clear, upfront fees</h3>
+							<p>All consultation and prescription fees are published openly on our website with lower funded rates for enrolled patients.</p>
+							<p class="zh">所有收费标准公开透明，注册病人享有政府资助优惠价格。</p>
+						</div>
+						<div class="promise-card">
+							<h3>Convenient digital care</h3>
+							<p>Book appointments, request repeat scripts, message our nurses, or use the Patient Portal from your phone.</p>
+							<p class="zh">支持网上预约、在线续方、留言咨询及手机端快速服务。</p>
+						</div>
+					</div>
+				</div>
+			</section>
+		</main>
+
+		<!-- Shared Footer -->
+		<div id="site-footer"></div>
+
+		<!-- Pay Online Bank Details Modal -->
+		<dialog id="pay-modal" class="pay-modal" aria-labelledby="pay-modal-title">
+			<div class="pay-modal-inner">
+				<button type="button" class="pay-modal-close" id="close-pay-modal" aria-label="Close">&times;</button>
+
+				<h2 id="pay-modal-title">ASB Bank Details <span class="zh">银行账户</span></h2>
+
+				<div class="bank-details-box">
+					<div class="bank-row">
+						<span class="bank-label">Account Number 帐号</span>
+						<span class="bank-value">
+							<strong id="bank-acct">12-3033-0051764-00</strong>
+							<button type="button" class="copy-btn" id="copy-acct-btn">Copy 复制</button>
+						</span>
+					</div>
+					<div class="bank-row">
+						<span class="bank-label">Account Name 户名</span>
+						<span class="bank-value"><strong>Wattle Healthcare Ltd</strong></span>
+					</div>
+					<div class="bank-row">
+						<span class="bank-label">Reference 参考</span>
+						<span class="bank-value"><strong>Name 姓名, Date of Birth 出生日期</strong></span>
+					</div>
+				</div>
+
+				<table class="pay-fee-table">
+					<thead>
+						<tr>
+							<th></th>
+							<th>Consultations<span class="zh">诊所/电话会诊</span></th>
+							<th>Prescription<span class="zh">处方</span></th>
+						</tr>
+					</thead>
+					<tbody>
+						<tr>
+							<th>Adult + CSC<span class="zh">成人 + CSC</span></th>
+							<td>$20</td>
+							<td>$15</td>
+						</tr>
+						<tr>
+							<th>Adult<span class="zh">成人</span></th>
+							<td>$30</td>
+							<td>$15</td>
+						</tr>
+						<tr>
+							<th>14–17 yr/岁</th>
+							<td>$13</td>
+							<td>$10</td>
+						</tr>
+						<tr>
+							<th>0–13 yr/岁</th>
+							<td colspan="2" class="price-free">Free 免费</td>
+						</tr>
+					</tbody>
+				</table>
+			</div>
+		</dialog>
+
+		<script src="assets/js/nav.js?v=3"></script>
+		<script src="assets/js/footer.js?v=2"></script>
+		<script>
+			(function () {
+				var openBtn = document.getElementById('open-pay-modal');
+				var closeBtn = document.getElementById('close-pay-modal');
+				var modal = document.getElementById('pay-modal');
+				var copyBtn = document.getElementById('copy-acct-btn');
+				var acctText = document.getElementById('bank-acct');
+
+				if (openBtn && modal) {
+					openBtn.addEventListener('click', function (e) {
+						e.preventDefault();
+						modal.showModal();
+					});
+				}
+				if (closeBtn && modal) {
+					closeBtn.addEventListener('click', function () {
+						modal.close();
+					});
+				}
+				if (modal) {
+					modal.addEventListener('click', function (e) {
+						if (e.target === modal) modal.close();
+					});
+				}
+				if (copyBtn && acctText) {
+					copyBtn.addEventListener('click', function () {
+						navigator.clipboard.writeText(acctText.textContent.trim()).then(function () {
+							copyBtn.textContent = 'Copied 已复制';
+							setTimeout(function () {
+								copyBtn.textContent = 'Copy 复制';
+							}, 2000);
+						});
+					});
+				}
+			})();
+		</script>
+	</body>
+</html>
