@@ -1571,8 +1571,7 @@ p {
 	}
 	.nav-inner.is-open {
 		flex-wrap: wrap;
-		padding-top: 0.85rem;
-		padding-bottom: 1.25rem;
+		padding: 0.85rem 1.5rem 1.25rem 1.5rem;
 	}
 	.nav-inner.is-open .nav-links {
 		display: flex;
