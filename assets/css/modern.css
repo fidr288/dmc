@@ -433,6 +433,12 @@ p {
 	border-left-color: #16a34a;
 }
 
+.notice-accordion.is-info {
+	border-color: #bfdbfe;
+	border-left-color: #2563eb;
+}
+
+
 .notice-accordion summary {
 	list-style: none;
 	cursor: pointer;
@@ -484,6 +490,11 @@ p {
 .is-holiday .notice-badge {
 	background: var(--holiday-bg);
 	color: var(--holiday-text);
+}
+
+.is-info .notice-badge {
+	background: #eff6ff;
+	color: #1d4ed8;
 }
 
 .notice-title-zh {
