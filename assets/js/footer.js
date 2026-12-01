@@ -45,7 +45,7 @@
 							<li><a href="https://nationalwomenshealth.adhb.govt.nz/our-services/contraception-clinic/" target="_blank" rel="noopener">Free Contraception Clinics 免费避孕</a></li>
 							<li><a href="https://www.healthnz.govt.nz/health-topics/keeping-healthy/cancer-screening/bowel-screening" target="_blank" rel="noopener">Bowel Screening 肠道筛查</a></li>
 							<li><a href="ferinject-info.html">Iron Infusion 静脉铁剂输注</a></li>
-							<li><a href="zolendronic-info.html">zolendronate Infusion 唑来膦酸输注</a></li>
+							<li><a href="zolendronic-info.html">Zolendronate Infusion 唑来膦酸输注</a></li>
 						</ul>
 					</div>
 				</div>
