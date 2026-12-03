@@ -264,6 +264,7 @@ p {
 	background: radial-gradient(circle at 88% 15%, #e6f2f0 0%, #ffffff 48%, var(--bg-page) 100%);
 	border-bottom: 1px solid var(--border);
 }
+
 .hero h1 {
 	font-size: clamp(1.9rem, 3.6vw, 2.85rem);
 	font-weight: 700;
@@ -338,6 +339,7 @@ p {
 	box-shadow: var(--shadow-sm);
 	transition: transform 0.16s ease, box-shadow 0.16s ease, border-color 0.16s ease;
 }
+
 .action-card.is-featured {
 	background: #f4faf9;
 	border-color: #99d5cd;
@@ -347,12 +349,14 @@ p {
 	background: var(--brand);
 	color: #ffffff;
 }
+
 .action-card:hover {
 	transform: translateY(-2px);
 	box-shadow: var(--shadow-md);
 	border-color: var(--accent);
 	color: var(--brand);
 }
+
 .action-icon {
 	width: 2.5rem;
 	height: 2.5rem;
@@ -437,7 +441,6 @@ p {
 	border-color: #bfdbfe;
 	border-left-color: #2563eb;
 }
-
 
 .notice-accordion summary {
 	list-style: none;
@@ -994,9 +997,8 @@ p {
 	margin-top: 1.5rem;
 }
 
-
 /* ==========================================================================
-   Policy Pages (privacy-statement.html, lab-results-policy.html)
+   Policy Pages & Bilingual Cards
    ========================================================================== */
 
 .policy-grid {
@@ -1004,6 +1006,18 @@ p {
 	grid-template-columns: repeat(2, minmax(0, 1fr));
 	gap: 1.5rem;
 	align-items: start;
+}
+
+@media screen and (min-width: 1025px) {
+	.policy-grid-aligned {
+		align-items: stretch;
+	}
+	.policy-grid-aligned .policy-card {
+		display: grid;
+		grid-row: span 5;
+		grid-template-rows: subgrid;
+		row-gap: 0;
+	}
 }
 
 .policy-card {
@@ -1079,6 +1093,7 @@ p {
 .policy-callout p:last-child {
 	margin-bottom: 0;
 }
+
 .policy-list {
 	list-style: none;
 	margin: 0;
@@ -1103,11 +1118,15 @@ p {
 	font-weight: 700;
 }
 
+.policy-highlight,
 .policy-list li.policy-highlight {
 	background: var(--brand-soft);
 	border-left: 3px solid var(--brand);
 	border-radius: var(--radius-sm);
 	padding: 0.85rem 1rem;
+	font-size: 0.92rem;
+	line-height: 1.6;
+	color: var(--text-main);
 }
 
 .policy-list li.policy-highlight::before {
@@ -1605,13 +1624,13 @@ p {
 		gap: 0.65rem;
 		padding-top: 0.5rem;
 	}
-        .fees-two-col {
+	.fees-two-col {
 		grid-template-columns: 1fr;
 	}
-        .policy-grid {
+	.policy-grid {
 		grid-template-columns: 1fr;
 	}
-        .resources-grid {
+	.resources-grid {
 		grid-template-columns: 1fr;
 		gap: 0.75rem;
 	}
@@ -1655,19 +1674,75 @@ p {
 		max-width: 64px;
 		max-height: 64px;
 	}
-        .fees-table thead th,
-                .fees-table tbody th,
-                .fees-table tbody td {
-	                padding: 0.75rem 0.85rem;
-        		font-size: 0.86rem;
+	.fees-table {
+		min-width: 0;
+		width: 100%;
 	}
-        .policy-card {
+	.fees-table thead th,
+	.fees-table tbody th,
+	.fees-table tbody td {
+		padding: 0.75rem 0.85rem;
+		font-size: 0.86rem;
+	}
+	.fees-table-ages thead {
+		position: absolute;
+		width: 1px;
+		height: 1px;
+		overflow: hidden;
+		clip: rect(0, 0, 0, 0);
+		white-space: nowrap;
+	}
+	.fees-table-ages tbody {
+		display: block;
+		width: 100%;
+	}
+	.fees-table-ages tbody tr {
+		display: grid;
+		grid-template-columns: repeat(3, minmax(0, 1fr));
+		border-bottom: 1px solid #cbd5e1;
+	}
+	.fees-table-ages tbody tr:last-child {
+		border-bottom: none;
+	}
+	.fees-table-ages tbody tr th[scope="row"] {
+		grid-column: 1 / -1;
+		display: block;
+		width: 100%;
+		background-color: var(--bg-tint);
+		padding: 0.7rem 0.9rem;
+		text-align: left;
+		border-bottom: 1px solid var(--border);
+	}
+	.fees-table-ages tbody tr td.price-col {
+		display: flex;
+		flex-direction: column;
+		align-items: center;
+		justify-content: center;
+		text-align: center;
+		padding: 0.7rem 0.35rem;
+		border-right: 1px solid var(--border);
+		border-bottom: none;
+		min-width: 0;
+	}
+	.fees-table-ages tbody tr td.price-col:last-child {
+		border-right: none;
+	}
+	.fees-table-ages tbody tr td.price-col::before {
+		content: attr(data-label);
+		display: block;
+		font-size: 0.75rem;
+		font-weight: 600;
+		color: var(--text-muted);
+		margin-bottom: 0.25rem;
+		line-height: 1.2;
+	}
+	.policy-card {
 		padding: 1.35rem;
 	}
-        .roles-grid {
+	.roles-grid {
 		grid-template-columns: 1fr;
 	}
-        .brand-logo strong {
+	.brand-logo strong {
 		font-size: 1.05rem;
 	}
 	.brand-mark {
@@ -1675,7 +1750,7 @@ p {
 		height: 2rem;
 		font-size: 0.9rem;
 	}
-        .room-card {
+	.room-card {
 		padding: 1.4rem 0.9rem 1.2rem 0.9rem;
 	}
 	.video-instructions {
