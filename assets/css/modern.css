@@ -752,6 +752,10 @@ p {
 	align-items: start;
 }
 
+.fees-two-col > div {
+	min-width: 0;
+}
+
 .fees-card-heading {
 	font-size: 1.18rem;
 	margin-bottom: 0.85rem;
@@ -826,6 +830,7 @@ p {
 .fees-table .price-val {
 	font-weight: 700;
 	color: #111827;
+	white-space: nowrap;
 }
 
 .fees-table .price-free {
@@ -836,6 +841,7 @@ p {
 	color: var(--holiday-text);
 	font-size: 0.84rem;
 	font-weight: 700;
+	white-space: nowrap;
 }
 
 .fees-notes {
@@ -1625,7 +1631,7 @@ p {
 		padding-top: 0.5rem;
 	}
 	.fees-two-col {
-		grid-template-columns: 1fr;
+		grid-template-columns: minmax(0, 1fr);
 	}
 	.policy-grid {
 		grid-template-columns: 1fr;
@@ -1641,6 +1647,9 @@ p {
 }
 
 @media screen and (max-width: 640px) {
+	.container {
+		padding: 0 1rem;
+	}
 	.actions-grid,
 	.doctors-grid,
 	.support-grid,
@@ -1678,63 +1687,20 @@ p {
 		min-width: 0;
 		width: 100%;
 	}
+	.fees-table thead th {
+		white-space: normal;
+	}
+	.fees-table thead th.price-col {
+		white-space: nowrap;
+	}
 	.fees-table thead th,
 	.fees-table tbody th,
 	.fees-table tbody td {
-		padding: 0.75rem 0.85rem;
-		font-size: 0.86rem;
+		padding: 0.65rem 0.75rem;
+		font-size: 0.84rem;
 	}
-	.fees-table-ages thead {
-		position: absolute;
-		width: 1px;
-		height: 1px;
-		overflow: hidden;
-		clip: rect(0, 0, 0, 0);
-		white-space: nowrap;
-	}
-	.fees-table-ages tbody {
-		display: block;
-		width: 100%;
-	}
-	.fees-table-ages tbody tr {
-		display: grid;
-		grid-template-columns: repeat(3, minmax(0, 1fr));
-		border-bottom: 1px solid #cbd5e1;
-	}
-	.fees-table-ages tbody tr:last-child {
-		border-bottom: none;
-	}
-	.fees-table-ages tbody tr th[scope="row"] {
-		grid-column: 1 / -1;
-		display: block;
-		width: 100%;
-		background-color: var(--bg-tint);
-		padding: 0.7rem 0.9rem;
-		text-align: left;
-		border-bottom: 1px solid var(--border);
-	}
-	.fees-table-ages tbody tr td.price-col {
-		display: flex;
-		flex-direction: column;
-		align-items: center;
-		justify-content: center;
-		text-align: center;
-		padding: 0.7rem 0.35rem;
-		border-right: 1px solid var(--border);
-		border-bottom: none;
-		min-width: 0;
-	}
-	.fees-table-ages tbody tr td.price-col:last-child {
-		border-right: none;
-	}
-	.fees-table-ages tbody tr td.price-col::before {
-		content: attr(data-label);
-		display: block;
-		font-size: 0.75rem;
-		font-weight: 600;
-		color: var(--text-muted);
-		margin-bottom: 0.25rem;
-		line-height: 1.2;
+	.fees-table tbody td.price-col {
+		white-space: normal;
 	}
 	.policy-card {
 		padding: 1.35rem;
